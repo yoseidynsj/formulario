@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Formulario de Solicitud de Servicio Profesional</title>
+</head>
+<body>
+    <h1>INFOTEP</h1>
+    <h2>Formulario de Solicitud de Formación Profesional</h2>
+
+    <hr> 
+<form>
+
+
+    <p>Fecha: <input type="date" name="fecha"></p>
+    <fieldset>
+        <legend><strong>DATOS DEL SERVICIO</strong></legend>
+        <label>1-SERVICIO/CURSO SOLICITADO:</label> 
+        <input type="texto" name="nombrecurso"
+        ><br>
+        <label>2-HORARIO DISPONIBLE:</label>
+        <input type="checkbox" name="horario" value="manana"> MAÑANA
+        <input type="checkbox" name="horario" value="tarde"> TARDE
+        <input type="checkbox" name="horario" value="noche"> NOCHE
+        <input type="checkbox" name="horario" value="sabado"> SABADO
+        <input type="checkbox" name="horario" value="domingo"> DOMINGO
+ </fieldset>
+
+ <fieldset>
+    <legend><strong>DATOS PERSONALES</strong></legend>
+<label>3-APELLIDOS:</label>
+<input type="text" name="apellidos"> 
+<label>4-NOMBRES</label>
+<input type="text" name="nombres"><br>
+ 
+<label>5-APODO:</label>
+<input type="text" name="apodo">
+<label>6-CEDULA O PASAPORTE:</label>
+<input type="number" name="nombres"><br>
+
+<label>7-SEXO:</label> 
+<label>M</label>
+<input type="radio" name="sexo" value="M">
+<label>F</label>
+<input type="radio" name="sexo" value="F"><br>
+
+<label>8-ESTADO CIVIL:</label>
+<label>SOLTERO/A</label>
+<input type="radio" name="estado_civil" value="soltero">
+<label>CASADO/A</label> 
+<input type="radio" name="estado_civil" value="casado">
+<label>DIVORCIADO/A</label>
+<input type="radio" name="estado_civil" value="divorciado">
+<label>UNION LIBRE</label> 
+<input type="radio" name="estado_civil" value="union_libre"><br>
+
+<label>9-DIRECCION:</label>
+<input type="text" name="direccion">
+  
+<label>10-PROVINCIA:</label> 
+<input type="text" name="provincia">
+<label>11-CIUDAD:</label>
+<input type="text" name="ciudad"><br>
+
+<label>12-MUNICIPIO:</label> 
+<input type="text" name="municipio">
+<label>13-SECTOR/BARRIO:</label> 
+<input type="text" name="sector_barrio"><br>
+
+<label>14-TELEFONOS:</label> 
+<label>Residencial</label> 
+<input type="tel" name="telefono">
+<label>Movil</label> 
+<input type="tel" name="celular"> 
+<label>Otro</label> 
+<input type="tel" name="otro"><br>
+ 
+<label>15-FECHA DE NACIMIENTO:</label> 
+<input type="number" name="nacimiento"> 
+<label>16-EDAD:</label> 
+<input type="number" name="edad">
+
+<label>17-LUGAR DE NACIMIENTO:</label> 
+<input type="text" name="lugar_nacimiento"><br>
+
+<label>18-CORREO ELECTRONICO:</label> 
+<input type="email" name="correo"><br>
+
+<label>19-¿ES USTED UNA PERSONA CON DISCAPACIDAD?</label> 
+<input type="checkbox" name="discapacidad" value="SI">SI
+         <input type="checkbox" name="discapacidad" value="no">NO<br>
+<label>EN CASO AFIRMATIVO, ESPECIFIQUE CUAL:</label>
+<input type="checkbox" name="especificacion" value="auditiva">AUDITIVA
+         <input type="checkbox" name="especificacion" value="motriz">MOTRIZ
+         <input type="checkbox" name="especificacion" value="visual">VISUAL
+         <input type="checkbox" name="especificacion" value="intelectual">INTELECTUAL
+ </fieldset>
+ <fieldset>
+    <legend><strong>DATOS EDUCACIONALES</strong></legend>
+<label>20-ESTUDIA EN LA ACTUALIDAD:</label>
+<label>SI</label>
+<input type="checkbox" name="estudia_en_la_actualidad" value="si">
+<label>EN QUE HORARIO:</label> 
+<input type="text" name="horario_de_estudio">
+<label>NO</label>
+<input type="checkbox" name="estudia_en_la_actualidad" value="no"><br>
+<label>21-NIVEL DE EDUCACION:(MARCAR EL ULTIMO CURSO APROBADO EN LA EDUCACION FORMAL)</label><br>
+<label>SABE LEER Y ESCRIBIR</label>
+<input type="checkbox" name="sabe_leer_y_escribir"><br>
+<label>EDUCACION BASICA</label>
+<input type="checkbox" name="educacion_basica">
+<label>GRADO</label> 
+<input type="text" name="grado"><br>
+<label>EDUCACION MEDIA</label>
+<input type="checkbox" name="educacion_media">
+<label>GRADO</label>
+<input type="text" name="grado"><br>
+UNIVERSITARIO INCOMPLETO
+<input type="checkbox" name="universitario_incompleto">
+<label>NIVEL</label>
+<input type="text" name="nivel">
+<label>CARRERA</label>
+<input type="text" name="carrera"><br>
+<label>UNIVERSITARIO COMPLETO</label>
+<input type="checkbox" name="universitario_completo">
+<label>NIVEL</label>
+<input type="text" name="nivel">
+<label>PROFESION</label>
+<input type="text" name="profesion"><br>
+</fieldset>
+ <fieldset>
+<legend><strong>DATOS LABORALES</strong></legend>
+<label>22-SITUACION LABORAL:   EMPLEADO</label>
+<input type="checkbox" name="empleado ">
+<labe>DESEMPLEADO</label>
+<input type="checkbox" name="desempleado">
+<label>BUSCANDO PRIMER EMPLEO</label>
+<input type="checkbox" name="buscando_primer_empleo"><br>
+<label>TRABAJADOR POR CUENTA PROPIA</label>
+<input type="checkbox" name="trabajador_por_cuenta_propia">
+<label>JORNALERO(CHIRIPERO)</label>
+<input type="checkbox" name="jornalero_chiripero">
+<label>TRABAJADOR EMPRESA FAMILIAR</label>
+<input type="checkbox" name="trabajador_empresa_familiar"><br><br>
+
+<label><strong>RELLENAR SOLO SI ES EMPLEADO</strong></label><br>
+<label>23-NOMBRE DE LA EMPRESA</label>
+<input type="text" name="nombre_de_la_empresa">
+<label>24-TELEFONO:</label>
+<input type="tel" name="telefono"><br>
+<label>25-OCUPACION O PUESTO DE TRABAJO QUE USTED DESEMPENA ACTUALMENTE:</label>
+<input type="text" name="trabajo_actual"><br>
+<label>26-HORARIO DE TRABAJO:</label>
+<input type="text" name="trabajo_actual"><br>
+<label>27-ACTIVIDAD PRINCIPAL DE LA EMPRESA:</label>
+<input type="text" name="actividad_principal_de_la_empresa">
+ </fieldset>
+
+ <fieldset>
+<br>
+<legend><strong>INFORMACIONES IMPORTANTES</strong></legend>
+<label><strong>TODOS LOS SOLICITANTES</strong></label><br><br>
+<label>Deben anexar fotocopias de:</label><br>
+<label>-Cedula de identidad y electoral o pasaporte</label><br>
+<label>-Documentacion que avale nicel de escolaridad</label><br>
+<label>(siempre que el programa de formacion exija escolaridad de 8vo. en adelante).</label><br><br>
+<label><strong>SOLICITANTES REMITIDOS POR EMPRESAS</strong></label><br>
+<label>Deben anexar constancia de trabajo de la empresa donde kabora.</label><br><br>
+<label><strong>SOLICITANTES DEL SERVICIO DE EVALUCACION/CERTIFICACION</strong></Label><br>
+    <label>Deben presentar constancias de experiencia de trabajo en la ocupacion a evaluar</label><br><br>
+<label>_______________________________________</label><br>
+<label>Firma del solicitante</label><br>
+<hr>
+<label><strong>Para ser rellenado por personal autorizado solamente</strong></label><br><br>
+<label>Recibido por:</label>
+<input type="text" name="recibido por"><br>
+<label>Persona responsable:</label>
+<input type="text" name="persona responsable"><br>
+<label>Gerencia Regional:</label>
+<input type="text" name="gerencia regional"><br>
+<label>Centro, empresa o institucion:</label>
+<input type="text" name="centro,empresa o institucion"><br><br>
+ </fieldset>
+</form>
+</body>
